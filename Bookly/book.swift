@@ -1,9 +1,4 @@
-//
-//  book.swift
-//  Bookly
-//
-//  Created by Benjamin Yang on 11/17/25.
-//
+
 import SwiftData
 import Foundation
 

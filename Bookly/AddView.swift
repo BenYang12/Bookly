@@ -1,9 +1,4 @@
-//
-//  AddView.swift
-//  Bookly
-//
-//  Created by Benjamin Yang on 11/17/25.
-//
+
 
 import Foundation
 import SwiftUI
@@ -46,13 +41,10 @@ struct AddView: View {
                 
                 Section{
                     Button("Save"){
-                        let newBook = Book(author: author,
-                                           title: title,
-                                           genre: genre,
-                                           rating: rating,
-                                           notes: notes)
+                        let newBook = Book(author: author,title: title,genre: genre,rating: rating,notes: notes)
                         modelContext.insert(newBook)
                         dismiss()
+                       
                         
                     
                     }
