@@ -1,17 +1,14 @@
-
-import SwiftData
 import Foundation
-
-//proof of concept -> build database
+import SwiftData
 
 @Model
-class Book {
+final class Book {
     var author: String
     var title: String
     var genre: String
     var rating: Int
     var notes: String
-    
+
     init(author: String, title: String, genre: String, rating: Int, notes: String) {
         self.author = author
         self.title = title
@@ -19,5 +16,4 @@ class Book {
         self.rating = rating
         self.notes = notes
     }
-    
 }
